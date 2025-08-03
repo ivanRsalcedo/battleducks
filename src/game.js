@@ -24,6 +24,8 @@ export default function startGame() {
   computerContainer.addEventListener('click', (e) => {
     if (gameOver) return;
 
+    randomizeBtn.disabled = true;
+
     const x = Number(e.target.dataset.x);
     const y = Number(e.target.dataset.y);
     if (isNaN(x) || isNaN(y)) return;
