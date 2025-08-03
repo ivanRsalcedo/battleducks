@@ -15,9 +15,11 @@ Smash that green ["Use this template"](https://github.com/new?template_name=webp
 ```bash
 git clone https://github.com/yourname/your-new-repo.git
 ```
+
 ```
 cd your-new-repo
 ```
+
 ```
 npm install
 code .
