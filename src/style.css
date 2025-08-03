@@ -7,7 +7,7 @@
 :root {
   --font-main: 'Nunito', sans-serif;
   --color-bg: #02000f;
-  --color-text: white;
+  --color-text: #eee;
 
   --board-bg: #234192;
   --cell-bg: #3b4bf6;
@@ -15,11 +15,27 @@
   --ship-color: #6b7280;
   --hit-color: red;
   --miss-color: white;
-  --board-border: white;
+  --board-border: #eee;
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 6rem;
+}
+
+button {
+  background-color: var(--cell-bg);
+  color: var(--color-text);
+  padding: .3rem 1.5rem;
+  border: none;
+  border-radius: 15px;
+}
+
+button:hover {
+    transform: scale(102%);
+}
+
+button:active {
+    transform: scale(95%);
 }
 
 body {
@@ -36,14 +52,19 @@ body {
   margin-top: 30px;
 }
 
+#boards p {
+  margin-top: .5rem;
+  font-style: italic;
+}
+
 .board {
   display: grid;
   grid-template-columns: repeat(10, 30px);
   grid-template-rows: repeat(10, 30px);
-  gap: 2px;
+  gap: 1.5px;
   background-color: var(--board-bg);
   padding: 5px;
-  border: 2px solid var(--board-border);
+  border: 4px solid var(--board-border);
 }
 
 .cell {
