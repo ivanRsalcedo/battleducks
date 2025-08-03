@@ -53,6 +53,10 @@ body {
     border: 1px solid var(--cell-border);
 }
 
+.cell:hover {
+    border: 2px dashed greenyellow;
+}
+
 .cell:active {
     transform: scale(105%);
 }
