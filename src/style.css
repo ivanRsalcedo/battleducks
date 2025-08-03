@@ -1,5 +1,81 @@
 * {
-    margin: 0;
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
+}
+
+:root {
+    --font-main: 'Nunito', sans-serif;
+    --color-bg: #02000f;
+    --color-text: white;
+
+    --board-bg: #234192;
+    --cell-bg: #3b4bf6;
+    --cell-border: #18abf0;
+    --ship-color: #6b7280;
+    --hit-color: red;
+    --miss-color: white;
+    --board-border: white;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+body {
+    font-family: var(--font-main);
+    text-align: center;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+#boards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(10, 30px);
+    gap: 2px;
+    background-color: var(--board-bg);
+    padding: 5px;
+    border: 2px solid var(--board-border);
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    background-color: var(--cell-bg);
+    border: 1px solid var(--cell-border);
+}
+
+.cell:active {
+    transform: scale(105%);
+}
+
+.cell.ship {
+    background-color: var(--ship-color);
+}
+
+.cell.hit::after,
+.cell.miss::after {
+    content: "";
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 6px;
+}
+
+.cell.hit::after {
+    background-color: var(--hit-color);
+}
+
+.cell.miss::after {
+    background-color: var(--miss-color);
 }
